@@ -7,7 +7,9 @@ Freelance engagement. Client details, people and resource names are anonymised; 
 
 ## Architecture
 
-Diagram: [`docs/architecture.drawio`](docs/architecture.drawio), with official AWS icons. Open it at [app.diagrams.net](https://app.diagrams.net) (File > Open from > Device).
+![VDI to AWS architecture](docs/architecture.png)
+
+Editable source: [`docs/architecture.drawio`](docs/architecture.drawio) (open at [app.diagrams.net](https://app.diagrams.net), File > Open from > Device).
 
 | Layer | AWS services | What was delivered |
 |---|---|---|
